@@ -1,7 +1,7 @@
 url: https://app.gravite.io/api/v2
-status: up
-code: 404
-responseTime: 235
-lastUpdated: 2026-12-28T23:02:45.033Z
+status: down
+code: 503
+responseTime: 474
+lastUpdated: 2026-12-29T18:14:47.537Z
 startTime: 2026-03-23T14:02:52.196Z
 generator: Upptime <https://github.com/upptime/upptime>
